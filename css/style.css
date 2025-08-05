@@ -1,0 +1,49 @@
+body 
+{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+overflow-x: hidden;
+/* background: url(https://c8.alamy.com/comp/2BGTR7X/a-smartphone-showing-the-flipkart-logo-rests-on-a-yellow-background-along-with-a-keyboard-glasses-pen-and-book-editorial-use-only-2BGTR7X.jpg); */
+}
+.navbar-links
+{
+margin-left: 5%;    
+}
+.navbar-links li 
+{
+display: inline-block;
+padding: 0px 20px;
+
+}
+.navbar-links a 
+{
+color: white;
+text-decoration: none;
+text-transform: capitalize;
+font-size: 18px;
+}
+
+h1
+{
+    font-size: 55px;
+}
+
+@media only screen and (min-width:320px) and (max-width:480px)
+{
+#content
+{
+    width: 100% !important;
+    height: auto;
+}
+    .navbar-links
+{
+margin-left: 0%;    
+}
+.navbar-links li 
+{
+display: block;
+padding: 15px 10px;
+
+}
+}

@@ -1,0 +1,222 @@
+body 
+{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+overflow-x: hidden;
+}
+.navbar-links
+{
+margin-left: 5%;    
+}
+.navbar-links li 
+{
+display: inline-block;
+padding: 0px 20px;
+
+}
+.navbar-links a 
+{
+color: white;
+text-decoration: none;
+text-transform: capitalize;
+font-size: 18px;
+}
+    #c1{
+            width: 72%;
+            height: auto;
+            padding: 1px;
+            margin: auto;
+            display: flex;
+            flex-direction: row;
+
+        }
+        #c2{
+            width: 72%;
+            height: auto;
+            padding: 1px;
+            margin: auto;
+            display: flex;
+            flex-direction: row;
+
+        }
+        .shose1{
+            width: 20%;
+            height: auto;
+            padding: 30px;
+        }
+        .shose1 img 
+        {
+         width: 100%;
+         height: auto;
+         border-radius: 25px;
+        }
+        .shose1 h1
+        {
+            font-size: 20px;
+        }
+        .shose2
+        {
+            width: 22%;
+            height: auto;
+            padding: 30px;
+        }
+        .shose2 img
+        {
+           width: 100%;
+           height: auto;
+           border-radius: 25px;
+        }
+        .shose2 h1
+        {
+            font-size: 20px;
+        }
+        .shose3
+        {
+            width: 22%;
+            height: auto;
+            padding: 30px;
+        }
+        .shose3 img
+        {
+            width: 100%;
+            height: auto;
+            border-radius: 25px;
+        }
+        .shose3 h1
+        {
+            font-size: 20px;
+        }
+        .shose4
+        {
+            width: 23%;
+            height: auto;
+            padding: 30px;
+        }
+        .shose4 img
+        {
+            width: 100%;
+            height: auto;
+            border-radius: 25px;
+        }
+        .shose4 h1
+        {
+            font-size: 20px;
+        }
+        .shose5
+        {
+            width: 22%;
+            height: auto;
+            padding: 30px;
+        }
+        .shose5 img
+        {
+            width: 100%;
+            height: auto;
+            border-radius: 25px;
+        }
+        .shose5 h1
+        {
+            font-size: 25px;
+        }
+
+@media only screen and (min-width:320px) and (max-width:480px)
+{
+        #c1{
+            width: 72%;
+            height: auto;
+            padding: 1px;
+            margin: auto;
+            display: flex;
+            flex-direction: row;
+
+        }
+        #c2{
+            width: 72%;
+            height: auto;
+            padding: 1px;
+            margin: auto;
+            display: flex;
+            flex-direction: row;
+
+        }
+        .shose1{
+            width: 20%;
+            height: auto;
+            padding: 25px;
+        }
+        .shose1 img 
+        {
+         width: 100%;
+         height: auto;
+         border-radius: 25px;
+        }
+        .shose1 h1
+        {
+            font-size: 12px;
+        }
+        .shose2
+        {
+            width: 22%;
+            height: auto;
+            padding: 20px;
+        }
+        .shose2 img
+        {
+           width: 100%;
+           height: auto;
+           border-radius: 25px;
+        }
+        .shose2 h1
+        {
+            font-size: 12px;
+        }
+        .shose3
+        {
+            width: 22%;
+            height: auto;
+            padding: 20px;
+        }
+        .shose3 img
+        {
+            width: 100%;
+            height: auto;
+            border-radius: 25px;
+        }
+        .shose3 h1
+        {
+            font-size: 12px;
+        }
+        .shose4
+        {
+            width: 23%;
+            height: auto;
+            padding: 20px;
+        }
+        .shose4 img
+        {
+            width: 100%;
+            height: auto;
+            border-radius: 25px;
+        }
+        .shose4 h1
+        {
+            font-size: 12px;
+        }
+        .shose5
+        {
+            width: 22%;
+            height: auto;
+            padding: 20px;
+        }
+        .shose5 img
+        {
+            width: 100%;
+            height: auto;
+            border-radius: 25px;
+        }
+        .shose5 h1
+        {
+            font-size: 12px;
+        }
+}
